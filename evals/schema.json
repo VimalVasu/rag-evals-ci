@@ -1,0 +1,26 @@
+{
+    "type":"object",
+    "properties":{
+      "run_id":{"type":"string"},
+      "ts":{"type":"string"},
+      "dataset_version":{"type":"string"},
+      "seed":{"type":"integer"},
+      "pipeline":{"type":"object"},
+      "metrics":{"type":"object","properties":{
+        "p_at_5":{"type":"number"},
+        "p50_ms":{"type":"number"},
+        "p95_ms":{"type":"number"},
+        "usd_per_query":{"type":"number"}
+      }},
+      "budgets":{"type":"object","properties":{
+        "p95_ms_max":{"type":"number"},
+        "p_at_5_drop_max":{"type":"number"},
+        "usd_per_query_max":{"type":"number"}
+      }},
+      "delta_vs":{"type":"string"},
+      "pass":{"type":"boolean"},
+      "notes":{"type":"string"}
+    },
+    "required":["run_id","ts","dataset_version","pipeline","metrics","budgets","pass"]
+  }
+  

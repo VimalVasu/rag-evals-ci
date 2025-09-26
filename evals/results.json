@@ -1,0 +1,52 @@
+[
+  {
+    "run_id": "2025-09-26T16:15:12.260Z#bm25@k=20",
+    "ts": "2025-09-26T16:15:12.261Z",
+    "dataset_version": "v0.1",
+    "seed": 42,
+    "pipeline": {
+      "retrieve": {
+        "type": "bm25",
+        "k": 20,
+        "analyzer": "simple",
+        "lowercase": true,
+        "stopwords": [
+          "the",
+          "a",
+          "an",
+          "of",
+          "for",
+          "to",
+          "and",
+          "or",
+          "is",
+          "are",
+          "on",
+          "at",
+          "in"
+        ]
+      },
+      "rerank": {
+        "type": "none"
+      },
+      "chunking": {
+        "tokens_per_chunk": 500,
+        "overlap": 50
+      }
+    },
+    "metrics": {
+      "p_at_5": 0.35,
+      "p50_ms": 0,
+      "p95_ms": 0,
+      "usd_per_query": 0
+    },
+    "budgets": {
+      "p95_ms_max": 800,
+      "p_at_5_drop_max": 0.03,
+      "usd_per_query_max": 0.03
+    },
+    "delta_vs": "baseline/v0.1",
+    "pass": false,
+    "notes": "FAIL: p95>800 or P@5 drop>0.03"
+  }
+]

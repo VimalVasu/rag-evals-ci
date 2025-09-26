@@ -1,0 +1,12 @@
+{"id":"D1","version":"v2","hash":"hD1v2","title":"Heater Diagnostics SOP v2","text":"Run CLI `heater:diag start`. Measure resistance 10.5–11.2Ω at H1. If E14, follow decision tree step 2–5.","lineage":{"replaces":"D7"}}
+{"id":"D2","version":"v2","hash":"hD2v2","title":"Grill Leveling SOP v2","text":"Level the machine using bubble gauge. Caution: heater is hot; lockout before adjustments.","lineage":{"replaces":"D8"}}
+{"id":"D3","version":"v1","hash":"hD3v1","title":"Motor M3 Cable Replacement","text":"Power off, lockout. Remove cover M3, disconnect JST-XH. Replace cable M3C-221. Torque 0.4 N·m.","lineage":{}}
+{"id":"D4","version":"v1","hash":"hD4v1","title":"Error Code E14 Reference","text":"E14 means heater not reaching setpoint. Check cartridge continuity, SSR output, and mains.","lineage":{}}
+{"id":"D5","version":"v1","hash":"hD5v1","title":"Preventive Maintenance—Monthly","text":"Verify heater terminals tight, inspect insulation, clean fan inlet. No diagnostic steps.","lineage":{}}
+{"id":"D6","version":"v1","hash":"hD6v1","title":"Inventory: Heater Cartridge H1C","text":"SKU H1C-110V. 400W. Lead length 200mm. Not a diagnostic procedure.","lineage":{}}
+{"id":"D7","version":"v1","hash":"hD7v1","title":"Heater Diagnostics SOP v1 (obsolete)","text":"Old flow: run `heater:diag`. Resistance 9–10Ω. Steps differ from v2.","lineage":{}}
+{"id":"D8","version":"v1","hash":"hD8v1","title":"Grill Leveling SOP v1 (obsolete)","text":"Old leveling steps; superseded by v2.","lineage":{}}
+{"id":"D9","version":"v1","hash":"hD9v1","title":"Thermistor T1 Test","text":"Use multimeter: 100kΩ at 25°C. If drifting, recalibrate channel T1.","lineage":{}}
+{"id":"D10","version":"v1","hash":"hD10v1","title":"Heater SSR Replacement","text":"Replace SSR if no output on control signal while E14 present. Observe wiring diagram.","lineage":{}}
+{"id":"D11","version":"v1","hash":"hD11v1","title":"Safety Lockout/Tagout","text":"Always disconnect mains, verify zero energy before service.","lineage":{}}
+{"id":"D12","version":"v1","hash":"hD12v1","title":"Motor Cable Pinout","text":"M3 JST-XH 4-pin mapping: 1A/1B/2A/2B.","lineage":{}}

@@ -1,0 +1,7 @@
+{
+    "dataset_version":"v0.1",
+    "metrics":{"p_at_5":0.60,"p95_ms":800,"usd_per_query":0.00},
+    "budgets":{"p95_ms_max":800,"p_at_5_drop_max":0.03,"usd_per_query_max":0.03},
+    "notes":"Initial guardrail targets for v0.1. Update only when promoting a new accepted baseline."
+  }
+  

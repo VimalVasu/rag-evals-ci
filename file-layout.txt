@@ -1,0 +1,10 @@
+/evals/
+  dataset.jsonl          # queries + candidate doc IDs (frozen for a version)
+  labels.jsonl           # per-query, which of top-5 are relevant
+  results.json           # append-only run logs (metric deltas, budgets)
+  schema.json            # JSON Schema for results.json entries
+/docs/
+  chunks.jsonl           # your indexed chunks (id, text, version, hash, lineage)
+/config/
+  retrieval.json         # BM25/embedding params, topK, chunking settings
+  budgets.json           # p95 latency and $/query budgets

@@ -1,0 +1,8 @@
+{"dataset_version":"v0.1","query_id":"Q1","query":"How do I run diagnostics on the grill heater?","candidate_doc_ids":["D1","D2","D3","D4","D5","D6","D7"]}
+{"dataset_version":"v0.1","query_id":"Q2","query":"Replace motor cable M3","candidate_doc_ids":["D3","D12","D11","D1","D4","D5","D2"]}
+{"dataset_version":"v0.1","query_id":"Q3","query":"What does error E14 mean and what should I check?","candidate_doc_ids":["D4","D1","D10","D5","D6","D11","D9"]}
+{"dataset_version":"v0.1","query_id":"Q4","query":"Level the machine after install","candidate_doc_ids":["D2","D8","D11","D5","D1","D6","D4"]}
+{"dataset_version":"v0.1","query_id":"Q5","query":"Test the thermistor on channel T1","candidate_doc_ids":["D9","D1","D5","D11","D6","D4","D2"]}
+{"dataset_version":"v0.1","query_id":"Q6","query":"When do I replace the SSR for the heater?","candidate_doc_ids":["D10","D4","D1","D5","D11","D6","D7"]}
+{"dataset_version":"v0.1","query_id":"Q7","query":"Monthly preventive checks for heater area","candidate_doc_ids":["D5","D11","D1","D2","D4","D6","D9"]}
+{"dataset_version":"v0.1","query_id":"Q8","query":"Is H1C heater cartridge in stock?","candidate_doc_ids":["D6","D1","D4","D5","D2","D11","D9"]}

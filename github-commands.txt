@@ -1,0 +1,22 @@
+# 1. Create the project folder locally
+mkdir rag-bm25-ci
+cd rag-bm25-ci
+
+# 2. Initialize git and npm
+git init
+npm init -y
+
+# 3. Add all the files from the starter kit (docs/, evals/, config/, scripts/, etc.)
+# (You can create/copy them manually or use your editor to paste them in.)
+# After they exist, stage them:
+git add .
+
+# 4. Make the first commit
+git commit -m "Initial commit: BM25 baseline eval harness with CI"
+
+# 5. Add the GitHub remote (replace with your repo URL)
+git remote add origin https://github.com/YOURUSER/rag-bm25-ci.git
+
+# 6. Push up to GitHub (main branch)
+git branch -M main
+git push -u origin main

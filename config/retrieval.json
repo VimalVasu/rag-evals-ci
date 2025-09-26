@@ -1,0 +1,6 @@
+{
+    "retrieve":{"type":"bm25","k":20,"analyzer":"simple","lowercase":true,"stopwords":["the","a","an","of","for","to","and","or","is","are","on","at","in"]},
+    "rerank":{"type":"none"},
+    "chunking":{"tokens_per_chunk":500,"overlap":50}
+  }
+  

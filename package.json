@@ -1,0 +1,17 @@
+{
+    "name": "rag-evals",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "eval": "node scripts/eval_runner.mjs"
+    },
+    "version": "1.0.0",
+    "main": "index.js",
+    "directories": {
+        "doc": "docs"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "description": ""
+}
