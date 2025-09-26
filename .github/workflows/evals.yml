@@ -1,0 +1,21 @@
+# .github/workflows/evals.yml
+name: RAG Evals
+
+on:
+  push:
+    branches: [ main, "**" ]   # run on any branch push (incl. your feature branch)
+  pull_request:
+    branches: [ main ]         # and on PRs targeting main
+  workflow_dispatch:           # allow manual runs from the Actions tab
+
+jobs:
+  eval:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm ci || npm i
+      - name: Run evals (P@5/p95 gates)
+        run: npm run eval
